@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-90 -90 180 180">
+  <defs>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb347"/><stop offset=".55" stop-color="#ff6a1a"/><stop offset="1" stop-color="#e23d0f"/></linearGradient>
+    <linearGradient id="emberV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset=".6" stop-color="#ff6a1a"/><stop offset="1" stop-color="#e23d0f"/></linearGradient>
+  </defs>
+  <circle r="80" fill="#1a140f" stroke="url(#ember)" stroke-width="4"/>
+  <circle r="68" fill="none" stroke="#443528"/>
+  <!-- the Lombo L -->
+  <path d="M-48 -48 H-14 V-42 H-22 V22 H40 V40 H-48 V34 H-40 V-42 H-48 Z" fill="url(#emberV)"/>
+  <!-- LomboWrapped's mark: a gift box tied with a ribbon and a bow, in the L's open corner -->
+  <g fill="url(#emberV)">
+    <rect x="-8" y="-13" width="52" height="9" rx="1.5"/>
+    <rect x="-4" y="-2" width="44" height="18" rx="1.5"/>
+  </g>
+  <rect x="15" y="-13" width="6" height="29" fill="#1a140f"/>
+  <g fill="none" stroke="url(#ember)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M18 -16 C12 -30 0 -27 4 -20 C6 -17 12 -16 18 -16 Z"/>
+    <path d="M18 -16 C24 -30 36 -27 32 -20 C30 -17 24 -16 18 -16 Z"/>
+  </g>
+</svg>

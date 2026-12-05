@@ -113,6 +113,14 @@ its own and needs no database.
 
 **Can I leave names out?** Set `LOMBO_WRAPPED_SHOW_VIEWERS=false`.
 
+**How do I make the post look like my server?** Three things, none of them code:
+
+- **The name in the post** ("November 2026 on *Name*", "*Name* wrapped") is your Jellyfin server's name: Dashboard >
+  General > Server name. `plan` shows it.
+- **The sender's name and picture** in Discord are the webhook's own: channel settings > Integrations > Webhooks, pick
+  the webhook, set its name (for example your server's name) and upload your logo.
+- **When it posts:** `POST_HOUR` and the container's `TZ`.
+
 **Can I post to Slack, ntfy or email?** Use `WEBHOOK_FORMAT=generic` and a bridge such as Apprise, or your own code
 reading the JSON.
 

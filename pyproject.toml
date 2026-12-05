@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lombo-wrapped"
-version = "1.0.0"
+version = "1.0.1"
 description = "Posts a monthly (and yearly) viewing summary of a Jellyfin server to Discord or any webhook."
 readme = "README.md"
 requires-python = ">=3.12"

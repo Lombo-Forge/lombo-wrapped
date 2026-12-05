@@ -38,6 +38,7 @@ Due now: no (posts from 10:00)
 - [What stays the same in 1.x](#what-stays-the-same-in-1x)
 - [What is not verified](#what-is-not-verified)
 - [FAQ](#faq)
+- [Go further](#go-further)
 - [Contributing and licence](#contributing-and-licence)
 
 ## Install in a minute
@@ -113,8 +114,27 @@ its own and needs no database.
 
 **Can I leave names out?** Set `LOMBO_WRAPPED_SHOW_VIEWERS=false`.
 
+**How do I make the post look like my server?** Three things, none of them code:
+
+- **The name in the post** ("November 2026 on *Name*", "*Name* wrapped") is your Jellyfin server's name: Dashboard >
+  General > Server name. `plan` shows it.
+- **The sender's name and picture** in Discord are the webhook's own: channel settings > Integrations > Webhooks, pick
+  the webhook, set its name (for example your server's name) and upload your logo.
+- **When it posts:** `POST_HOUR` and the container's `TZ`.
+
 **Can I post to Slack, ntfy or email?** Use `WEBHOOK_FORMAT=generic` and a bridge such as Apprise, or your own code
 reading the JSON.
+
+## Go further
+
+The quick start above is the whole app; nothing here is needed to use it. When you want more:
+
+- **Tune it:** every setting is in [Settings](#settings) and [.env.example](.env.example).
+- **Build it into your own dashboard:** [docs/contracts.md](docs/contracts.md): the summary document, for your own page or bot (`WEBHOOK_FORMAT=generic`).
+- **Change what it does:** open this repository in a coding agent and ask for the change; its `adapt` skill
+  (`.claude/skills/adapt/`) keeps the safety checks in place. How the code is laid out: [docs/architecture.md](docs/architecture.md).
+- **Wire it into a whole server**, next to the other Lombo-Forge apps, the way the author's is:
+  [the map](https://github.com/Lombo-Forge/lombo/blob/main/docs/integrate.md).
 
 ## Contributing and licence
 

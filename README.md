@@ -136,4 +136,4 @@ The quick start above is the whole app; nothing here is needed to use it. When y
 
 ## Contributing and licence
 
-Contribution, security and conduct rules come from the [Lombo-Forge organisation](https://github.com/Lombo-Forge/.github). Licensed under [GPL-3.0](LICENSE). Credits are in [NOTICE.md](NOTICE.md). Not affiliated with or endorsed by the Jellyfin project or the Playback Reporting plugin's authors.
+Contribution, security and conduct rules come from the [Lombo-Forge organization](https://github.com/Lombo-Forge/.github). Licensed under [GPL-3.0](LICENSE). Credits are in [NOTICE.md](NOTICE.md). Not affiliated with or endorsed by the Jellyfin project or the Playback Reporting plugin's authors.

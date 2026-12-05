@@ -36,7 +36,7 @@ Due now: no (posts from 10:00)
 - [Commands](#commands)
 - [Settings](#settings)
 - [What stays the same in 1.x](#what-stays-the-same-in-1x)
-- [What is not verified](#what-is-not-verified)
+- [Known limits](#known-limits)
 - [FAQ](#faq)
 - [Go further](#go-further)
 - [Contributing and licence](#contributing-and-licence)
@@ -91,17 +91,15 @@ The command names and their options, the `LOMBO_WRAPPED_*` setting names and wha
 keeps the old behaviour. Something that has to go is named in the release notes of the release before it is removed.
 It only reads Playback Reporting with SELECT queries and never posts a period twice.
 
-## What is not verified
+## Known limits
 
-- **It was checked against one throwaway Jellyfin 12.4 with Playback Reporting 19.0.0.0** (the query answer, how
-  episodes are named, a missing plugin, a post to a test receiver). Other versions may differ; `doctor` will tell you
-  if the plugin's answer has changed shape.
-- **It has not posted to a real Discord channel yet.** The embed follows Discord's documented limits but was only
-  sent to a local test receiver.
+- **Tested on:** the author's server since December 2026 (Jellyfin 12.4 with Playback Reporting), and a throwaway
+  Jellyfin 12.4 with Playback Reporting 19.0.0.0 (the query answer, how episodes are named, a missing plugin). Other
+  versions may differ; `doctor` tells you if the plugin's answer has changed shape.
+- The Discord embed follows Discord's documented limits and was tested against a local receiver.
 - **Time zones:** months are cut on the dates the plugin stores. Whether those are the server's local time or UTC was
   not checked; near midnight on the last day of a month a play may land in the wrong month.
-- **The year post** needs the plugin to keep data for 24 months (its default is 3); this was tested with made-up
-  rows, not a real year.
+- **The year post** needs the plugin to keep data for 24 months (its default is 3); it was tested with made-up rows.
 
 ## FAQ
 

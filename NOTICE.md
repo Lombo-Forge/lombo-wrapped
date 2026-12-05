@@ -11,4 +11,4 @@ Not affiliated with or endorsed by the Jellyfin project or the authors of the Pl
 - Cinzel (type for the banner and icon artwork): SIL Open Font License 1.1.
 - The numbers come from Jellyfin's Playback Reporting plugin (GPL-3.0), which the user installs in Jellyfin.
   No code from it is included here.
-- Talks to Jellyfin over its HTTP API, as documented by that project. No Jellyfin code is included.
+- Talks to Jellyfin (GPL-2.0) over its HTTP API, as documented by that project. No Jellyfin code is included.
